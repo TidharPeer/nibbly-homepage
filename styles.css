@@ -5,3 +5,50 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 .store-availability{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:30px}.store-option{width:196px;min-height:108px;padding:18px 20px;text-align:left;background:#294438;color:#fff;border-radius:18px;box-shadow:0 9px 20px #57794d25;display:flex;flex-direction:column;align-items:flex-start}.store-platform{font-size:12px;font-weight:700;color:#d5e5cb}.store-option strong{font-family:Nunito,"DM Sans",sans-serif;font-size:24px;line-height:1.2;margin:3px 0 6px}.store-option small{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#d5e5cb}@media(max-width:440px){.store-availability{gap:10px}.store-option{width:min(100%,290px);min-height:96px}}
 .store-option-link{transition:transform .25s,box-shadow .25s}.store-option-link:hover{transform:translateY(-4px);box-shadow:0 14px 28px #31533e35}.store-option-link:focus-visible{outline:3px solid #aa70c9;outline-offset:5px}
+
+.trailer{
+  background:#eef2e2;
+}
+.trailer-inner{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,320px);
+  align-items:center;
+  gap:clamp(32px,7vw,100px);
+  max-width:985px;
+  margin:auto;
+}
+.trailer-copy h2{
+  font-size:clamp(43px,5.2vw,78px);
+  line-height:1.04;
+  letter-spacing:-.055em;
+  margin-bottom:20px;
+}
+.trailer-copy p{
+  max-width:38ch;
+  margin-bottom:0;
+  font-size:17px;
+  line-height:1.7;
+  color:#51674d;
+}
+.trailer-video{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:9 / 16;
+  background:#294438;
+  border-radius:24px;
+  box-shadow:0 18px 34px #627b5030;
+}
+.trailer-video:focus-visible{
+  outline:3px solid #aa70c9;
+  outline-offset:5px;
+}
+@media(max-width:720px){
+  .trailer-inner{
+    grid-template-columns:1fr;
+    justify-items:center;
+    text-align:center;
+  }
+  .trailer-copy p{margin-inline:auto}
+  .trailer-video{max-width:320px}
+}
