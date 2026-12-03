@@ -52,3 +52,9 @@
   .trailer-copy p{margin-inline:auto}
   .trailer-video{max-width:320px}
 }
+
+.brand-prefix {
+  margin-inline-end: .4em;
+  font-size: .4em;
+  letter-spacing: .08em;
+}
