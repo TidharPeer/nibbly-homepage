@@ -58,3 +58,13 @@
   font-size: .4em;
   letter-spacing: .08em;
 }
+
+.footer-peerpush {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+.footer-peerpush a {
+  display: block;
+  max-width: 100%;
+}
