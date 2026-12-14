@@ -4,7 +4,7 @@ import { resolve } from 'node:path';
 const root = resolve(import.meta.dirname);
 const dist = resolve(root, 'dist');
 mkdirSync(dist, { recursive: true });
-for (const file of ['index.html', 'styles.css', 'script.js', 'terms.html', 'privacy.css']) copyFileSync(resolve(root, file), resolve(dist, file));
+for (const file of ['index.html', 'styles.css', 'script.js', 'terms.html', 'privacy.css', 'big-adventure-privacy.html', 'big-adventure-terms.html', 'big-adventure-delete.html']) copyFileSync(resolve(root, file), resolve(dist, file));
 
 const policy = JSON.parse(readFileSync(resolve(root, 'privacy.json'), 'utf8'));
 const escape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
